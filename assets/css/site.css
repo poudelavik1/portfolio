@@ -556,6 +556,19 @@ h2 {
 .project p:not(.project__meta) { color: var(--muted); font-size: .96rem; }
 .project .text-link { margin-top: auto; align-self: flex-start; font-size: .92rem; }
 
+/* Featured project: full row, screenshot beside the text. */
+.project--featured { grid-column: 1 / -1; }
+.project--featured .project__media { aspect-ratio: 16 / 10; }
+.project--featured .project__media img { object-position: left top; }
+.project--featured h3 { font-size: 1.45rem; }
+.project code { font-size: .9em; }
+@media (min-width: 900px) {
+  .project--featured { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .project--featured .project__media { border-bottom: 0; border-right: 1px solid var(--line); }
+  .project--featured .project__body { padding: 28px 30px; justify-content: center; }
+  .project--featured .text-link { margin-top: 8px; }
+}
+
 /* ---------- Experience & education ---------- */
 
 .timeline-grid {
