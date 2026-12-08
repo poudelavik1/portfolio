@@ -181,12 +181,12 @@
 
           <article class="project reveal" data-tags="computational">
             <div class="project__media project__media--chart">
-              <img src="assets/img/truss-convergence.jpg" width="1400" height="840" loading="lazy" alt="Convergence plot: truss weight falls in steps from about 20,000 to under 1,000 over 800 function evaluations.">
+              <img src="assets/img/truss-method-comparison.jpg" width="1400" height="708" loading="lazy" alt="Bar chart of optimized truss weight for each method and load case: SLSQP-based methods reach the exact optimum of about 850 kg, Adam is slightly heavier, and the PINN alone is 1.4 to 3.7 percent heavier.">
             </div>
             <div class="project__body">
-              <p class="project__meta">Python · SciPy · AIT · 2026</p>
-              <h3>Structural optimization of a 72-bar space truss</h3>
-              <p>Minimises the weight of the 72-bar space truss benchmark by sizing 16 member groups under stress and nodal displacement constraints, coupling a truss finite-element analysis with an optimization algorithm. Results compared with published benchmark solutions.</p>
+              <p class="project__meta">Python · SciPy · PyTorch · AIT · 2026</p>
+              <h3>72-bar space truss optimization: SQP, differentiable FE and PINN</h3>
+              <p>Minimises the weight of a 72-bar steel tower by sizing all 72 members under AISC ASD stress, buckling and 5&nbsp;mm displacement limits, using the direct stiffness method with SLSQP. Extended with a differentiable PyTorch FE model and a physics-informed neural network: exact autograd gradients reach the same optimum with about 37× fewer structural analyses, and a short SLSQP polish brings every PINN design to the exact optimum.</p>
               <a class="text-link" href="https://github.com/poudelavik1/72bartrussoptimization" target="_blank" rel="noopener">View code <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-up-right-from-square"></use></svg></a>
             </div>
           </article>
